@@ -125,3 +125,7 @@ npm run build
 ## 参考
 
 使用 [Next.js 官方安装说明](https://nextjs.org/docs/app/getting-started/installation) 的 App Router 项目结构。
+
+## 许可证
+
+[MIT](./LICENSE)
